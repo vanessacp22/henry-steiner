@@ -35,11 +35,13 @@ jobs:
         run: npm ci
 
       - name: Build
-        # Derive the base path from the repository name so project pages
-        # (https://<user>.github.io/<repo>/) resolve assets correctly.
-        # For a user/org page or custom domain, set BASE_PATH to '/'.
+        # This site is served from a custom domain (hsteiner.com) at the root,
+        # so assets must be built against '/'.
+        # If you ever drop the custom domain and use the github.io project URL
+        # (https://<user>.github.io/<repo>/), change this back to:
+        #   BASE_PATH: /${{ github.event.repository.name }}/
         env:
-          BASE_PATH: /${{ github.event.repository.name }}/
+          BASE_PATH: /
         run: npm run build
 
       - name: Upload Pages artifact
