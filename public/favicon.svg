@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Henry Steiner">
+  <rect width="64" height="64" rx="12" fill="#141414" />
+  <path
+    d="M8 46c14-4 22-16 24-30 4 10 14 14 24 12-6 10-18 16-30 16-8 0-14-2-18-2z"
+    fill="#F38AC3"
+    opacity="0.9"
+  />
+  <text
+    x="32"
+    y="30"
+    text-anchor="middle"
+    font-family="'Barlow Condensed', Arial, sans-serif"
+    font-weight="900"
+    font-size="30"
+    fill="#F5EFE7"
+  >HS</text>
+</svg>

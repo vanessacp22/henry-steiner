@@ -1,0 +1,56 @@
+/**
+ * Design tokens for the Henry Steiner portfolio.
+ *
+ * This is the single source of truth for the visual system. Tailwind v4 reads
+ * the `@theme` block below and generates utilities + CSS variables from it
+ * (e.g. `--color-pink` → `bg-pink`, `text-pink`; `--font-display` → `font-display`).
+ *
+ * To refine the identity, edit values HERE — colors, fonts, spacing, radii and
+ * motion all flow outward from this file. Fonts are loaded in index.html; change
+ * the families below and the <link> there together.
+ */
+
+@theme {
+  /* ----- Color palette ----- */
+  --color-ink: #141414; /* background dark */
+  --color-ivory: #f5efe7; /* background light / primary light text */
+  --color-pink: #f38ac3; /* primary pink */
+  --color-pink-muted: #e6abc9; /* muted pink */
+  --color-text-light: #f5efe7; /* primary light text */
+  --color-text-dark: #171717; /* primary dark text */
+  --color-text-muted: #858585; /* secondary text */
+
+  /* ----- Typography ----- */
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  /* ----- Border radii ----- */
+  --radius-card: 1.25rem; /* softly rounded media cards */
+  --radius-pill: 9999px;
+
+  /* ----- Transitions / motion ----- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 300ms;
+  --duration-slow: 600ms;
+
+  /* ----- Container widths ----- */
+  --container-page: 90rem; /* 1440px — max content width */
+
+  /* ----- Breakpoints (used by Tailwind `sm:`, `md:`, ... ) ----- */
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+}
+
+/* Additional (non-utility) design tokens kept as plain CSS variables. */
+:root {
+  /* Spacing rhythm for section padding, etc. */
+  --space-section: clamp(3.5rem, 8vw, 7rem);
+  --space-gutter: clamp(1.25rem, 4vw, 3rem);
+
+  /* Film-grain intensity (0 = none, 1 = strong). */
+  --grain-opacity: 0.06;
+}
