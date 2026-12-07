@@ -10,9 +10,15 @@ export function Footer() {
           {profile.name}
           <span className="text-pink">.</span>
         </p>
-        <p className="font-mono text-xs uppercase tracking-[0.14em] text-text-muted">
-          © {year} {profile.name} · Built with React &amp; Vite
-        </p>
+        <div className="flex flex-col gap-1 sm:items-end">
+          <p className="font-mono text-xs uppercase tracking-[0.14em] text-text-muted">
+            © {year} {profile.name} · Built with React &amp; Vite
+          </p>
+          <p className="font-mono text-xs uppercase tracking-[0.14em] text-text-muted">
+            Built &amp; designed by{' '}
+            <span className="text-ivory/80">Vanessa Perez Solutions</span>
+          </p>
+        </div>
       </Container>
     </footer>
   );

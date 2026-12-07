@@ -37,7 +37,10 @@ export function Hero({ onWatchReel }: HeroProps) {
       };
 
   return (
-    <section id="top" className="relative overflow-hidden bg-ink pt-24 pb-16">
+    <section
+      id="top"
+      className="relative flex min-h-[82svh] items-center overflow-hidden bg-ink pt-24 pb-10"
+    >
       {/* Decorative sweeping curves behind the portrait */}
       <DecorativeCurve
         variant="hero"
@@ -55,7 +58,7 @@ export function Hero({ onWatchReel }: HeroProps) {
         >
           <motion.h1
             variants={item}
-            className="headline text-ivory text-[clamp(3.5rem,11vw,8rem)]"
+            className="headline text-ivory text-[clamp(3rem,8.5vw,6.5rem)]"
           >
             <span className="block">{line1}</span>
             <span className="block italic text-pink">{line2}</span>
@@ -97,7 +100,7 @@ export function Hero({ onWatchReel }: HeroProps) {
           <img
             src={asset('images/placeholder-portrait.svg')}
             alt="Portrait of Henry Steiner (placeholder image)"
-            className="w-full max-w-md rounded-card object-cover grayscale"
+            className="w-full max-w-[16rem] rounded-card object-cover grayscale sm:max-w-xs lg:max-w-sm"
             width={480}
             height={600}
           />

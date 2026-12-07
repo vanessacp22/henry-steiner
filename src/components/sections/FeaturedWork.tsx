@@ -13,7 +13,7 @@ export function FeaturedWork({ onPlay }: FeaturedWorkProps) {
   return (
     <section
       id="work"
-      className="bg-ivory py-[var(--space-section)] text-text-dark"
+      className="bg-ivory pt-10 pb-[var(--space-section)] text-text-dark sm:pt-12"
     >
       <Container>
         <SectionHeading
